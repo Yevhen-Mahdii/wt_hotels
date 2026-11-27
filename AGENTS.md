@@ -1,136 +1,143 @@
-# Academic Report Editing Guidelines
+# Academic Project Report Creation Guidelines
 
-These instructions apply when creating, editing, or formatting an academic project report. They do not impose requirements on application development. Follow the user's latest instructions and any supplied institutional guidelines or template first.
+Create an academic project report from scratch using the user's assignment, project materials, and instructor's requirements. These instructions govern the report, not application development.
 
-Treat this file as reusable guidance. Do not assume a particular project, filename, technology stack, institution, report structure, or page count.
+Write the report in the language requested by the user. Follow explicit institutional requirements and supplied templates before the defaults below. Do not assume a particular project, filename, technology stack, institution, or page count.
 
-## Establish the document context
+## 1. Gather the source information
 
-- Identify the intended working document from the current request and workspace. If several candidates are plausible, resolve the ambiguity before editing.
-- Read the current document and inspect existing changes before making edits. Preserve the user's work; never replace it with an older backup.
-- Distinguish the assignment at the beginning, requirements in the main text, implementation discussion, and appendices. Similar labels do not mean these sections serve the same purpose.
-- Edit the established working document in place unless a separate deliverable is requested. Avoid accumulating competing final versions.
-- Store backups, scripts, rendered previews, and other verification artifacts separately from deliverables.
-- Stage, commit, or push only when requested. Include only the intended changes, and respect environment permissions. Do not circumvent a rejected operation.
+Before writing, establish:
 
-## Content and writing
+- The exact report topic, discipline, institution, faculty, department, specialty code and full name, group, author, supervisor, required signatories, and completion year.
+- The problem being addressed, intended users, project scope, required capabilities, and exclusions.
+- The implementation, technologies actually selected, data model, user roles, and main workflows.
+- Available evidence: source code, diagrams, screenshots, test results, deployment instructions, and literature.
+- The required structure, approximate length, formatting rules, and submission format.
 
-- Write the report in the language requested by the user. The language of these instructions does not determine the report's language.
-- Use clear, concrete academic prose. Prefer an impersonal style in analytical sections; direct instructions are appropriate in user guides.
-- Preserve technical meaning. Remove repetition where useful, but do not cut substantive content merely to hit a page count.
-- Describe capabilities supported by the implementation or supplied evidence. Do not invent functionality, performance measurements, financial benefits, or test results.
-- Distinguish planned checks, expected outcomes, and actually executed tests. A screenshot supports only what it visibly demonstrates.
-- Use domain terminology consistently. Keep distinct concepts separate, such as planned activity versus actual events, or revenue versus profit and payments.
-- Preserve factual dates, source access dates, sample data, and screenshot dates. Do not change them to match the year on the title page.
-- Keep citations consistent with the bibliography. Verify factual changes against the relevant source material or implementation.
+Obtain this information from the supplied materials where possible. Ask for essential missing information; do not invent names, institutional details, functionality, or results. Distinguish required capabilities, implemented capabilities, and planned work.
 
-## Assignment, requirements, and technical analysis
+## 2. Define the purpose and assignment
 
-- An assignment should explain the problem, intended application, users, and required capabilities at an appropriate level of detail.
-- Do not prescribe programming languages, frameworks, databases, deployment tools, or diagramming software unless those choices are explicit requirements.
-- When the development team chooses the technologies, describe them in the design or implementation discussion and explain their purpose.
-- Request diagrams generically in the assignment unless a specific notation or tool is required. Mentioning the tool actually used in the implementation discussion is still appropriate.
-- If the required structure includes a Technical Specification appendix, retain that title and purpose. Technical analysis may provide the basis for its requirements; it does not replace the required appendix.
-- In that appendix, state the goal as an improvement or reduction in time, effort, or costs. Then distinguish required capabilities from technical choices adopted after analysis. Explain those choices as implementation decisions rather than pretending they were prescribed in the initial assignment.
-- Avoid duplicating the assignment in an appendix. Each section should have a clear, distinct role.
+State the goal as a practical improvement, such as increasing operational efficiency or reducing time, effort, or costs. Explain how the proposed application is intended to support that goal. Do not claim a measured improvement without evidence.
 
-## Instructor criteria checklist
+The Individual Assignment should describe the problem and the intended application in concise terms:
 
-When applying an instructor's review prompt, retrieve and read the original criteria rather than relying only on a previous summary. Check the following explicitly, using the values and terminology supplied for the particular report:
+- Analyze the subject area and identify requirements.
+- Design the data model, access model, and main workflows, supported by diagrams.
+- Define the application capabilities and user outcomes to be delivered.
 
-- The specialty code and full name, faculty, discipline, and completion year match the assignment. Do not infer or invent missing institutional details.
-- The Individual Assignment immediately follows the title page.
-- The report topic is identical wherever it is formally stated. A product name may be used in the body without replacing the official topic.
-- The Technical Specification appendix states an improvement-oriented goal, such as reducing processing time or increasing operational efficiency. Do not claim that the improvement has been measured without evidence.
-- Chapters 1–4 contain relevant literature citations in square brackets, consistent with the bibliography.
-- The bibliography contains no Russian-language literature. Check the cited edition or language, not the author's nationality.
-- Figures have numbered captions. When auditing an instructor's rule that excludes appendix numbering, do not report appendix numbering as a violation of the main-chapter numbering scheme; still keep appendix references internally consistent.
-- Names in signature blocks follow the format “Given name SURNAME”. Do not apply this mechanically to bibliography entries or grammatical forms in prose.
-- A separate Appendices divider page follows the bibliography, with its label centered on the page.
-- The final appendix is the Illustrative Material section, using the required title in the report's language.
-- Analytical prose is impersonal: avoid “our system”, “we developed”, and similar first-person formulations. Direct user-guide instructions remain appropriate.
-- Page numbers appear at the upper right. The title page and Individual Assignment count toward pagination but display no page numbers; numbering is then visible from page 3.
+Adapt the tasks to the actual project. Avoid turning the assignment into an exhaustive implementation checklist. Do not prescribe languages, frameworks, databases, deployment tools, or diagramming software unless the assignment explicitly requires them.
 
-For a dedicated review requested in the instructor's format, return a table containing only criteria with findings, describe each issue, and identify its location. Do not append a general conclusion or recommendations when that review format prohibits them. Do not impose this output restriction on unrelated editing or delivery requests.
+## 3. Build the report structure
 
-## Formatting baseline
+Use the instructor's required structure. When none is supplied, use the following as a starting point and adapt the chapter titles to the project:
 
-Preserve the supplied template and the existing style system. Do not apply one uniform style to the title page, contents, body text, tables, captions, and code.
+1. Title page.
+2. Individual Assignment, immediately after the title page.
+3. Abstract, if required.
+4. Automatic table of contents.
+5. Introduction: relevance, problem, goal, object and subject of study where applicable, tasks, scope, and intended practical result.
+6. Chapter 1: subject-area analysis and requirements.
+7. Chapter 2: system design, architecture, data model, access model, and algorithms.
+8. Chapter 3: implementation and explanation of the principal technical decisions.
+9. Chapter 4: testing, deployment, and user instructions.
+10. Conclusions tied to the assignment and supported by the work performed.
+11. References.
+12. A separate Appendices divider page, with the label centered horizontally and vertically.
+13. Appendices containing relevant supporting material, including the Technical Specification.
+14. Illustrative Material as the final appendix, using the required title in the report's language.
 
-If no governing template or user instruction exists, the following is a provisional baseline for a conventional academic report. It is not a claim of compliance with any institution's standard.
+State the official topic identically wherever it appears formally. A product name may be introduced in the body, but must not replace the official topic inconsistently.
 
-| Element | Provisional baseline |
+Assign each section a distinct purpose. Avoid repeating the same explanation in the introduction, design chapter, implementation chapter, conclusions, and appendices.
+
+## 4. Write the Technical Specification appendix
+
+Title this appendix Technical Specification in the report's language. It should contain a concise, coherent statement of:
+
+- The official topic and improvement-oriented goal.
+- The intended application, users, and scope.
+- The principal functional requirements and access restrictions.
+- Technical decisions adopted after analysis, with brief reasons for their selection.
+- Deliverables and the scenarios or criteria used to verify them.
+
+Distinguish the initial needs from the implementation decisions. Use wording such as “Following analysis of the subject area and available technical approaches, it was decided to…” and “Based on the technical analysis, the following technologies were selected…”. Adapt the wording naturally to the report's language.
+
+Explain what each selected technology contributes. Do not present developer-selected tools as requirements originally imposed by the customer or instructor. Keep the appendix focused; detailed algorithms and implementation explanations belong in the main chapters.
+
+## 5. Write clear, evidence-based prose
+
+- Use concrete academic language and an impersonal style in analytical sections. Avoid “our system”, “we developed”, promotional language, and unsupported claims. Direct instructions are appropriate in a user guide.
+- Explain relationships and decisions in connected paragraphs. Use lists and tables when they make parallel items or comparisons easier to understand.
+- Use domain terminology consistently and distinguish concepts with different meanings, such as planned activity and actual events, or revenue, profit, and payments.
+- Describe only capabilities supported by the source materials. Identify planned work as planned.
+- Separate test procedures, expected results, and observed results. A proposed demonstration scenario is not a record of an executed test.
+- Use screenshots as evidence only for what they visibly show.
+- Preserve factual test dates, source access dates, and dates in sample data. They need not match the year on the title page.
+- Use relevant literature citations in square brackets in chapters 1–4 and match them to the reference list.
+- Do not include Russian-language literature. Check the language of the cited edition rather than the author's nationality.
+- Do not invent references, quotations, test counts, performance measurements, or economic benefits.
+
+## 6. Apply a consistent visual format
+
+Use the supplied institutional template when available. Otherwise, use this provisional baseline; it does not by itself establish compliance with any institution's standard.
+
+| Element | Default |
 | --- | --- |
 | Paper | A4, portrait |
 | Margins | Left 30 mm; right 15 mm; top and bottom 20 mm |
 | Body text | Times New Roman, 14 pt, black, justified |
-| Paragraphs | First-line indent 1.25 cm; 1.5 line spacing; no additional space after body paragraphs |
-| Headings | Consistent heading styles, bold, with explicit hierarchy and numbering |
+| Paragraphs | First-line indent 1.25 cm; 1.5 line spacing; no extra space after body paragraphs |
+| Headings | Consistent numbered heading styles, bold, with a clear hierarchy |
 | Figure captions | 12 pt, centered, no first-line indent; approximately 1.15 line spacing |
-| Page numbering | Follow the template; use continuous numbering and preserve any unnumbered front-matter pages |
+| Page numbers | Upper right; title and assignment pages counted but not visibly numbered; visible numbering starts at 3 |
 
-- Verify actual style inheritance and direct formatting before changing numerical settings.
-- Preserve landscape sections used for wide diagrams, including their boundaries, margins, headers, footers, and continuous numbering.
-- Start major sections and appendices on new pages when required by the established format. Preserve intentional divider pages.
-- Treat any agreed length as a target unless the user specifies a strict limit. Prefer readability and coherent sections over artificial compression.
-- Do not change the document's font size, margins, or global scale merely to fix one awkward page break.
+- Define separate styles for body text, headings, captions, tables, code, and the table of contents.
+- Use the format “Given name SURNAME” in signature blocks. Do not apply it mechanically to bibliography entries or grammatical forms in prose.
+- Start major chapters and appendices on new pages.
+- Use landscape pages where necessary for wide diagrams, while retaining continuous page numbering.
+- Generate the table of contents from heading styles rather than typing page numbers manually.
+- Treat the agreed length as a target unless a strict limit is specified. Do not pad the report with repetition or sacrifice readability to reach an arbitrary count.
 
-## Figures and references
+## 7. Integrate figures and tables
 
-- Every figure needs a meaningful reference in the explanatory text, preferably before the figure appears. A caption alone is not a reference.
-- Introduce what the reader should learn from the figure. Use the report's language and numbering convention consistently.
-- Keep figure numbers in the text and captions synchronized, including appendix figures.
-- Center figures and scale them proportionally. Do not distort their aspect ratio or make internal labels unreadable.
-- Keep each figure and its caption on the same page. Link the image paragraph to the caption with `keepNext`, and protect the caption with `keepLines` where appropriate.
-- Do not automatically link a caption to the next subsection.
-- Large diagrams may occupy separate pages after their first reference. This is preferable to starting a short subsection below a diagram and immediately splitting its explanation across pages.
-- Where practical, keep the explanatory text of a short subsection together and place its large illustrations on separate pages.
-- Preserve all existing illustrations unless adding, replacing, or removing them is part of the request.
+- Choose figures that explain the architecture, data, algorithms, workflows, or actual interface. Avoid redundant screenshots and decorative diagrams.
+- Refer to every figure in the explanatory text, preferably before it appears. Explain what the reader should notice. A caption does not replace a textual reference.
+- Number and caption figures consistently by chapter, with a separate convention for appendices. Match every textual reference to its caption.
+- Center figures and scale them proportionally. Internal labels must remain readable.
+- Keep each image and its caption on the same page. Do not attach its caption to the following subsection unnecessarily.
+- Large diagrams may occupy separate pages after their first reference. Where practical, keep a short subsection's explanation together instead of splitting it around a large figure.
+- Place table titles above their tables and keep them with the opening rows. Repeat header rows when a long table spans pages.
+- Keep compact tables together when practical. Allow cell text to wrap and rows to grow; avoid clipping and cramped columns.
+- Use tables for structured comparisons, mappings, and repeated records rather than as boxes for ordinary prose.
 
-## Tables and pagination
+## 8. Control pagination
 
 - Keep headings with the opening text that follows them. Avoid isolated headings and orphaned lines.
-- Use `keepNext` between selected related paragraphs and `keepLines` selectively. Do not chain an entire chapter together, as this can create excessive blank space.
-- Use paragraph pagination settings and explicit page breaks rather than repeated empty paragraphs.
-- Before removing an apparently empty paragraph, check for section boundaries, bookmarks, fields, drawings, and page breaks.
-- Keep a table title immediately before the table and with its first rows.
-- Allow long tables to span pages with repeated header rows. Keep compact tables together when practical.
-- Avoid fixed row heights that clip content. Check wrapping, column widths, cell padding, and text alignment.
-- Check for overlapping elements, clipped text, detached captions, objects outside margins, and unnecessary empty pages.
-- Evaluate adjacent pages together: a local improvement must not create a worse break in the next subsection.
+- Use paragraph pagination settings and page breaks rather than repeated blank paragraphs.
+- Apply keep-with-next and keep-lines-together settings selectively. Do not chain entire chapters together.
+- Review adjacent pages together. A large diagram should not force the next short subsection into a few lines at the bottom of its page and a continuation on another page.
+- Check figures, captions, tables, code blocks, section boundaries, margins, and page-number placement.
+- Avoid accidental empty pages and excessive gaps. The dedicated Appendices divider page is intentional.
 
-## Editing DOCX safely
+## 9. Verify the completed report
 
-- Preserve styles, fields, bookmarks, image relationships, headers, footers, section properties, and automatic contents.
-- Do not rely on fixed paragraph indices. Locate content by text and structural context, then verify that the intended target is unique.
-- Headings often appear both in the table of contents and in the body. Do not edit the first text match without distinguishing them.
-- When patching OOXML directly, change only the required elements and verify that other package contents remain intact.
-- Treat previous helper scripts as examples, not universally safe commands. They may contain obsolete indices, environment paths, or non-idempotent edits.
-- Preserve code samples as code and retain their established formatting. Do not apply body paragraph formatting indiscriminately to code or table cells.
+Before delivery:
 
-## Verification workflow
+1. Read the report against the original assignment and instructor's criteria, not only a summary of them.
+2. Verify institutional details, the completion year, signature names, and consistent wording of the official topic.
+3. Confirm the Individual Assignment immediately follows the title page.
+4. Confirm the Technical Specification states the improvement-oriented goal, main requirements, and technical choices adopted after analysis.
+5. Verify citations in chapters 1–4, reference-list consistency, and the absence of Russian-language sources.
+6. Check figure captions and textual references. If the instructor excludes appendix numbering from the main numbering check, assess appendix references separately for internal consistency.
+7. Confirm the Appendices divider follows the references and Illustrative Material is the final appendix.
+8. Check that conclusions and reported results are supported by the implementation and evidence.
+9. Recalculate pagination and update the automatic contents. Check that the first two pages are counted without visible numbers and that visible numbering begins at 3 in the upper-right corner.
+10. Render the document to PDF and page images. Inspect all pages for clipping, overlap, unreadable figures, awkward breaks, detached captions, and accidental blank pages. Text extraction alone is not a layout check.
+11. Correct any issues, regenerate the contents if needed, and render again after layout-sensitive changes. Inspect the latest output, not a stale preview.
 
-1. Read the revised text in context. Confirm that it satisfies the request and remains consistent with the surrounding material.
-2. Recalculate pagination and update the automatic table of contents after layout changes. Recalculate again if updating the contents changes pagination.
-3. Render the current document to PDF and page images. Inspect the whole document, with particular attention to edited pages and their neighbors. XML inspection or text extraction alone cannot validate layout.
-4. Check figures, captions, textual references, tables, section boundaries, page numbers, and unintended blank pages. Preserve intentional divider pages.
-5. Confirm that text, illustrations, and code have not been lost. Compare illustration counts before and after when no illustration changes were requested.
-6. Re-render after any further layout-sensitive edit. Ensure that the inspected images correspond to the latest document, not an earlier export.
-7. Report the concrete changes and any remaining verification limits. Deliver the intended document; do not present internal previews as additional final versions unless requested.
+Use suitable authoring and rendering tools available in the environment. Keep temporary files and verification previews separate from the deliverable. If a required check cannot be completed, report the limitation accurately rather than claiming it passed.
 
-## Tools and environment
+Deliver the requested document and briefly describe the result. Do not provide internal PDF or image previews as additional final versions unless requested.
 
-- Use available document editing and rendering tools appropriate to the environment. Discover runtime and library locations rather than hard-coding installation paths or version numbers.
-- In Codex environments with bundled dependencies, use `load_workspace_dependencies` when available to locate the supported runtime and libraries.
-- On Windows, Microsoft Word automation can recalculate pagination, update the contents, save the document, and export PDF. Relevant operations include `Documents.Open`, `Repaginate`, `TablesOfContents.Update`, `Save`, and `ExportAsFixedFormat` with PDF format code 17.
-- Close only the document and application instance opened for the task. Do not terminate all Word processes or interfere with the user's unrelated documents.
-- If a packaged renderer is unavailable, diagnose the failure before selecting an authorized alternative. Do not silently claim that rendering succeeded.
-- PDF page images can be produced with tools such as `pdf2image` or `pypdfium2`; text extraction tools such as `pypdf` provide additional checks but do not replace visual inspection.
-- If permissions block rendering or export, state the limitation accurately and follow the environment's approval process.
-- Let rendering scripts finish. Do not truncate their output through a consumer that exits early: image generation may stop and leave stale previews from a previous run.
-
-## Maintaining these instructions
-
-- Keep reusable rules separate from task history. Do not embed project-specific filenames, personal details, page positions, technology choices, or dated progress logs here.
-- Record task-specific decisions separately when needed, and label page counts and page positions as snapshots rather than permanent requirements.
-- Update these guidelines when the user changes a general preference. Do not turn a one-off layout decision into a universal rule.
+For a dedicated instructor-style review, return a table containing only criteria with findings and their locations. Omit a general conclusion or additional recommendations when the requested review format prohibits them. This restriction does not apply to ordinary document delivery.
