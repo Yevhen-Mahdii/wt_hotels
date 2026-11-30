@@ -65,6 +65,18 @@ Distinguish the initial needs from the implementation decisions. Use wording suc
 
 Explain what each selected technology contributes. Do not present developer-selected tools as requirements originally imposed by the customer or instructor. Keep the appendix focused; detailed algorithms and implementation explanations belong in the main chapters.
 
+### Proportionate Technical Specification for coursework
+
+- Treat a lecture presentation as guidance for the Technical Specification's substance and structure. Do not require word-for-word reproduction or a separate heading for every suggested section. Follow explicit instructor requirements and the user's agreed scope.
+- Keep the Technical Specification concise and proportionate to a course project. Combine related topics into coherent paragraphs. Aim for one readable page when the scope permits, but do not shrink the required font, spacing, or margins or omit essential information to force that length.
+- State a realistic, practical goal as an improvement in the users' work, such as reducing time spent finding available resources and maintaining records or reducing the risk of operational errors. Developing an application is a means to that goal. Describe the improvement as an intended outcome; do not invent measured savings, percentages, or proof of effectiveness.
+- Briefly identify the Individual Assignment for the course project and the relevant discipline as the basis for development. Do not invent approval dates or document identifiers.
+- Do not add development stages, a calendar schedule, deadlines, or a list of executing organizations unless the user or instructor explicitly requires them.
+- State the deliverables and concrete success criteria for the main workflow, including rejection of conflicting or unauthorized actions where applicable. Refer to the actual verification scenario in the main report instead of duplicating its detailed procedure. Keep the cross-reference accurate.
+- Reuse the report's documentation and references through concise cross-references where useful. A separate duplicate bibliography or complete documentation list in the appendix is not required unless expressly requested.
+- Do not introduce industrial formalities such as packaging, transportation, temperature and humidity limits, service staffing, recovery-time commitments, or acceptance acts unless they are relevant to the project or explicitly required.
+- Apply the report formatting rules in section 6 to the appendix. Assess substantive coverage separately from typography and rendered page layout; missing optional headings alone do not establish noncompliance.
+
 ## 5. Write clear, evidence-based prose
 
 - Use concrete academic language and an impersonal style in analytical sections. Avoid “our system”, “we developed”, promotional language, and unsupported claims. Direct instructions are appropriate in a user guide.
