@@ -34,7 +34,7 @@ Use the instructor's required structure. When none is supplied, use the followin
 
 1. Title page.
 2. Individual Assignment, immediately after the title page.
-3. Abstract, if required.
+3. Ukrainian abstract, followed immediately by an English abstract titled ABSTRACT on its own page; both precede the table of contents.
 4. Automatic table of contents.
 5. Introduction: relevance, problem, goal, object and subject of study where applicable, tasks, scope, and intended practical result.
 6. Chapter 1: subject-area analysis and requirements.
@@ -50,6 +50,14 @@ Use the instructor's required structure. When none is supplied, use the followin
 State the official topic identically wherever it appears formally. A product name may be introduced in the body, but must not replace the official topic inconsistently.
 
 Assign each section a distinct purpose. Avoid repeating the same explanation in the introduction, design chapter, implementation chapter, conclusions, and appendices.
+
+### Ukrainian and English abstracts
+
+- Include both the Ukrainian abstract and an English version unless the user or institutional requirements explicitly specify another arrangement. Place ABSTRACT on a separate page immediately after the Ukrainian abstract and before the table of contents.
+- Translate the Ukrainian abstract faithfully into natural academic English. Preserve its topic, author details, technologies, scope, and supported results. Do not introduce additional functionality, measurements, or claims in the English version.
+- Match the Ukrainian abstract's typography and heading hierarchy. Use a page break rather than blank paragraphs; keep the English abstract on one readable page without changing the required font, margins, or line spacing.
+- Include ABSTRACT in the automatic table of contents, continue page numbering, and update the contents after insertion. Verify that adding the English abstract adds one page without creating unintended blank pages or disrupting subsequent layouts.
+
 
 ## 4. Write the Technical Specification appendix
 
@@ -138,7 +146,7 @@ Before delivery:
 
 1. Read the report against the original assignment and instructor's criteria, not only a summary of them.
 2. Verify institutional details, the completion year, signature names, and consistent wording of the official topic.
-3. Confirm the Individual Assignment immediately follows the title page.
+3. Confirm the Individual Assignment immediately follows the title page. Confirm that the Ukrainian abstract is followed by a separate English ABSTRACT page before the table of contents, with matching content and formatting.
 4. Confirm the Technical Specification states the improvement-oriented goal, main requirements, and technical choices adopted after analysis.
 5. Verify citations in chapters 1–4, reference-list consistency, and the absence of Russian-language sources.
 6. Check figure captions and textual references. If the instructor excludes appendix numbering from the main numbering check, assess appendix references separately for internal consistency.
